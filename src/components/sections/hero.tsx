@@ -1,6 +1,7 @@
 import { ArrowRight, FileText } from 'lucide-react'
 
 import { Button } from '@/components/ui/button'
+import { Terminal } from '@/components/terminal'
 import { SITE } from '@/data/site'
 
 export function Hero() {
@@ -25,14 +26,13 @@ export function Hero() {
             {SITE.name}
           </h1>
 
-          <p className="mt-4 font-mono text-lg text-muted-foreground sm:text-xl">
-            <span className="text-primary">$</span> {SITE.role} @ {SITE.company}
-            <span className="caret ml-1" aria-hidden />
-          </p>
-
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {SITE.tagline}
           </p>
+
+          <div className="mt-6 max-w-xl">
+            <Terminal />
+          </div>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <Button asChild size="lg">
